@@ -1,26 +1,26 @@
 class Valyu < Formula
   desc "The search CLI for knowledge workers"
   homepage "https://github.com/valyuAI/valyu-cli"
-  version "1.5.0"
+  version "1.5.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.0/valyu-darwin-arm64.tar.gz"
-      sha256 "e16274f17a7309cca927cf0bbd96e810a52bcc9f65f93d7fab295f266a65e897"
+      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.1/valyu-darwin-arm64.tar.gz"
+      sha256 "f3424a516adf57257213307dadb08a6d59c5c774ad08d66b4abf019feb2bf9c3"
     else
-      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.0/valyu-darwin-x64.tar.gz"
-      sha256 "106d7e4a7505be628aa7af873bb2dd8866e282ec7141026a478cfe2cdad664c9"
+      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.1/valyu-darwin-x64.tar.gz"
+      sha256 "f72963ca48116b327939f0c75f3d61068b0267d7aa58c8dfcf7e2eb14bed34f6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.0/valyu-linux-arm64.tar.gz"
-      sha256 "374a5ad2b61a1930f3f68a91cc560f4cc6cbd5dfb21c31c8147567618f8c2ef8"
+      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.1/valyu-linux-arm64.tar.gz"
+      sha256 "66e05e36ed8fcc082f9d606618ac71805025eec6e8e21aa6ebfa83364922b754"
     else
-      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.0/valyu-linux-x64.tar.gz"
-      sha256 "f225dc5b76406eee58f03a308ef9ec5199933220cd62f1cf501f09043f95b139"
+      url "https://github.com/valyuAI/valyu-cli/releases/download/v1.5.1/valyu-linux-x64.tar.gz"
+      sha256 "485c845ebb665a79f125ea4d009069b3ed6bea09d3988e3b974eb1b0a2a492b5"
     end
   end
 
